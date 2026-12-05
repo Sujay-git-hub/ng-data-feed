@@ -1,19 +1,8 @@
 {
-  "updated": "2026-11-28T03:16:38Z",
+  "updated": "2026-12-05T02:23:45Z",
   "source": "EIA Weekly Natural Gas Storage Report (NW2 \u2014 Lower 48)",
-  "latestDate": "2026-11-20",
+  "latestDate": "2026-11-27",
   "history": [
-    {
-      "period": "2026-09-04",
-      "value": 3254,
-      "change": 40,
-      "avg5yr": 3240,
-      "yearAgo": 3333,
-      "season": "Injection",
-      "vsAvg": 14,
-      "vsAvgPct": 0.4,
-      "vsYearAgo": -79
-    },
     {
       "period": "2026-09-11",
       "value": 3298,
@@ -134,6 +123,17 @@
       "vsAvg": 833,
       "vsAvgPct": 27.5,
       "vsYearAgo": -66
+    },
+    {
+      "period": "2026-11-27",
+      "value": 3834,
+      "change": -24,
+      "avg5yr": 2940,
+      "yearAgo": 3913,
+      "season": "Withdrawal",
+      "vsAvg": 894,
+      "vsAvgPct": 30.4,
+      "vsYearAgo": -79
     }
   ]
 }
