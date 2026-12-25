@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-19T00:26:48Z",
+  "updated": "2026-12-25T23:53:25Z",
   "source": "CFTC Disaggregated Futures (023391 NAT GAS ICE LD1)",
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-21",
   "history": [
-    {
-      "reportDate": "2026-09-22",
-      "oi": 8014941,
-      "pm_l": 4498431,
-      "pm_s": 2418226,
-      "sd_l": 865146,
-      "sd_s": 3055139,
-      "mm_l": 578727,
-      "mm_s": 417959,
-      "chg_oi": 0,
-      "chg_mm_l": 0,
-      "chg_mm_s": 0,
-      "chg_sd_l": 0,
-      "chg_sd_s": 0,
-      "mm_net": 160768,
-      "sd_net": -2189993,
-      "pm_net": 2080205,
-      "mm_net_chg": -28933,
-      "sd_net_chg": -52888
-    },
     {
       "reportDate": "2026-09-29",
       "oi": 7686828,
@@ -242,6 +222,26 @@
       "pm_net": 2302008,
       "mm_net_chg": -4472,
       "sd_net_chg": -52438
+    },
+    {
+      "reportDate": "2026-12-21",
+      "oi": 7699122,
+      "pm_l": 4652036,
+      "pm_s": 2307451,
+      "sd_l": 893100,
+      "sd_s": 2859056,
+      "mm_l": 396984,
+      "mm_s": 559480,
+      "chg_oi": 0,
+      "chg_mm_l": 0,
+      "chg_mm_s": 0,
+      "chg_sd_l": 0,
+      "chg_sd_s": 0,
+      "mm_net": -162496,
+      "sd_net": -1965956,
+      "pm_net": 2344585,
+      "mm_net_chg": -29400,
+      "sd_net_chg": 4482
     }
   ]
 }
